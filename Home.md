@@ -5,7 +5,7 @@
 ### مدير التحميلات الذكي والسريع لنظام ويندوز
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Engineer-Ahmed-Said-Official/ADM/releases)
-[![Version](https://img.shields.io/badge/Version-1.0.7-success?style=for-the-badge)](https://github.com/Engineer-Ahmed-Said-Official/ADM/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.8-success?style=for-the-badge)](https://github.com/Engineer-Ahmed-Said-Official/ADM/releases)
 
 [📥 تحميل البرنامج](https://github.com/Engineer-Ahmed-Said-Official/ADM/releases/latest) • [🌐 الموقع الرسمي](https://www.asm-echo.com/) • [📺 يوتيوب](https://www.youtube.com/@ASM-ECHO) • [📘 فيسبوك](https://www.facebook.com/ASM0ECHO)
 
